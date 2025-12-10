@@ -196,7 +196,7 @@ def filtrar_cliente(cpf, clientes):
 
 def recuperar_conta_cliente(cliente):
     if not cliente.contas:
-        print("\n@@@ Cliente não possui conta! @@@")
+        print("\n@@@ Este cliente não possui conta! @@@")
         return
 
     # FIXME: não permite cliente escolher a conta
