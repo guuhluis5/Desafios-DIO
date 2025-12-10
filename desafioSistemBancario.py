@@ -208,7 +208,7 @@ def depositar(clientes):
     cliente = filtrar_cliente(cpf, clientes)
 
     if not cliente:
-        print("\n@@@ Cliente não encontrado! @@@")
+        print("\n@@@ Cliente não foi encontrado! @@@")
         return
 
     valor = float(input("Informe o valor do depósito: "))
